@@ -25,6 +25,8 @@ Será necessária uma conta na AWS.
 
 [Site AWS](https://aws.amazon.com/pt/)
 
+Para esse projeto, pode-se utilizar o usuário root, mas é recomendado que se crie outro usuário por questões de segurança.
+
 Após criar a conta, será necessário instalar o Command Line Interface (_CLI_) da AWS e posteriormente criar um usuário de acesso na AWS
 
 [Instalar o CLI](https://docs.aws.amazon.com/pt_br/cli/latest/userguide/cli-chap-welcome.html)
