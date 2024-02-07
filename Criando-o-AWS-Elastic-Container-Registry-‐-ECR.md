@@ -34,6 +34,25 @@ Selecione o _checkbox_ do repositório e clique em "View push commands" e será 
 
 Selecione o sistema operacional utilizado e execute os comandos, seguindo a ordem de 1 ao 4.
 
+* Passo 1, será feito o login do seu ambiente com o AWS ECR.
+* Passo 2, será criado a imagem utilizada.
+* Passo 3, será inserido uma tag na imagem criada.
+* Passo 4, será feito upload (Push) da imagem para o AWS ECR.
+
+Após a finalização do passo 4, clique no nome do repositório e a imagem será exibida.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/9f42b82d-90a7-46fc-980e-f10616803f89)
+
+Para finalizar, será necessário copiar a URI da imagem, para ser utilizada na criação do contâiner.
+
+Clique em "latest" e na próxima tela, copie a URI e deixe salva em algum bloco de notas.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/67a01013-8b5c-4eca-ad1e-eb8b7955cc63)
+
+Executado todas essas ações, iremos para o serviço de banco de dados, AWS RDS.
+
+
+
 
 
 
