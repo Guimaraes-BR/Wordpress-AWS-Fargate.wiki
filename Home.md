@@ -4,7 +4,7 @@ Neste projeto, o objetivo principal será de criar e configurar o Wordpress na A
 
 As configurações que envolvem o Wordpress, não serão aprofundadas.
 
-## # **Serviços utilizados:**
+## **Serviços utilizados:**
 
 * Docker;
 * AWS RDS;
