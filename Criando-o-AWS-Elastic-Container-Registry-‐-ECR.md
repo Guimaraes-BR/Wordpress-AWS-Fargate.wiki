@@ -35,9 +35,20 @@ Selecione o _checkbox_ do repositório e clique em "View push commands" e será 
 Selecione o sistema operacional utilizado e execute os comandos, seguindo a ordem de 1 ao 4.
 
 * Passo 1, será feito o login do seu ambiente com o AWS ECR.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/d06022cb-a15e-4e10-924f-efc22c485ef4)
+
 * Passo 2, será criado a imagem utilizada.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/46e60646-a396-4db9-9d4f-79b09bf0f670)
+
 * Passo 3, será inserido uma tag na imagem criada.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/112f3b0d-498d-452f-9510-7cf3a1e82731)
+
 * Passo 4, será feito upload (Push) da imagem para o AWS ECR.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/dfe84d2a-3c4a-4224-bcbd-736cca90b046)
 
 Após a finalização do passo 4, clique no nome do repositório e a imagem será exibida.
 
