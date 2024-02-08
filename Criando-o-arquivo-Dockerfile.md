@@ -24,3 +24,4 @@ Crie uma pasta e dentro dela o arquivo Dockerfile com o texto a baixo.
 
 Após a criação do arquivo, será necessário a execução de alguns comandos via terminal e neste caso, para fins didáticos, utilizarei o PowerShell do Windows.
 
+Mas antes da execução dos comandos, será necessário a configuração do AWS Elastic Container Registry - ECR.
