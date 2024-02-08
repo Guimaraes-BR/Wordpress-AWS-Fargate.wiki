@@ -58,10 +58,13 @@ Clique em "View connection details" e guarde as informações exibidas.
 
 ![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/986afb81-fd1b-4cf5-8eb0-8f2a87b7d366)
 
+Após aguardar alguns minutos, verifique se o banco de dados está ativo.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/2fe3f922-cedb-4fc2-8229-2e62c6d4085b)
 
 ## _**Lembre-se de parar o banco de dados sempre que não for utilizado.**_
 
-O próximo passo, será enviar a imagem do Wordpress para a AWS.
+O próximo passo, será criar o arquivo Dockerfile.
 
 
 
