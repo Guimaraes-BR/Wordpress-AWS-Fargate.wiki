@@ -1,6 +1,6 @@
 Para armazenar os dados relacionados ao Wordpress, será utilizado o AWS Relational Database Service - RDS.
 
-[AWS RDS](https://aws.amazon.com/pt/rds/)
+[Mais detalhes sobre AWS RDS](https://aws.amazon.com/pt/rds/)
 
 Após entrar no portal da AWS, pesquise por RDS clique no resultado exibido.
 
