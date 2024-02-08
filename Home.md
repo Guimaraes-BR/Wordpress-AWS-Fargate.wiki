@@ -33,7 +33,7 @@ Após criar a conta, será necessário instalar o Command Line Interface (_CLI_)
 
 Criar usuário para acesso via CLI (veja até o final da página).
 
-[Crir usuário](https://docs.aws.amazon.com/pt_br/cli/latest/userguide/cli-authentication-user.html)
+[Criar usuário](https://docs.aws.amazon.com/pt_br/cli/latest/userguide/cli-authentication-user.html)
 
 _**### A execução deste projeto irá gerar custos nas execuções dos serviços, sendo assim, destrua o ambiente caso não seja mais utilizado.**_
 
