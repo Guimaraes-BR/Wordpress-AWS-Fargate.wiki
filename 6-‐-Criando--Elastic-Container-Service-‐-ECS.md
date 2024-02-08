@@ -74,8 +74,85 @@ Confira se a policy foi incluída corretamente para finalizar a ação.
 
 ![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/2c8d971a-8694-461a-9751-92aec97169fa)
 
-## O acesso Full não é recomendado, está sendo utilizado somente para a prática.
+**O acesso Full não é recomendado, está sendo utilizado somente para a prática.**
 
+# Configurando o serviço para o Wordpress
+
+Após criar a Task definitions, será exibido a mensagem a baixo:
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/b7df6c2f-5c5d-4af8-bb91-e2c79988a8d6)
+
+Para criar o serviço, clique em Deploy e "Create service".
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/69563b57-d136-415b-a19e-8aa8b00cdd9c)
+
+Preencha os campos conforme os prints a baixo:
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/70facf50-80af-437c-aa86-c0018a356c09)
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/691a0025-642f-4b1b-b6b2-cbbafe87a04b)
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/05f51db2-9c77-4178-99d9-7c98d0e93124)
+
+Em Networking, selecione a VPC criada, mantendo somente as subnets públicas.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/13846a0d-46c3-417a-9292-c16a93dd8c7f)
+
+Em Load balancing, será utilizado o Application Load balancer e Target Groupjá criados.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/de2a5479-27d9-4d44-8273-7c3cc36bbd1b)
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/faf9bb3e-b752-4d30-af18-fc1034f191d0)
+
+Para finalizar clique em "Create".
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/fa2ca3db-4511-4b7a-bcd3-dde7fa306f43)
+
+A criação do serviço levará alguns minutos para finalizar.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/9c7773dd-c4b8-495e-8de2-f8f30fdf76d8)
+
+Ao finalizar a mensagem a baixo será exibida:
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/da051d3e-e0be-41db-b0f9-861bea9c9113)
+
+# Conferindo o acesso ao Wordpress pelo ALB
+
+Ainda na mesma página, selecione a aba "Configuration and Networking", e clique em DNS names.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/c44b790c-9b2b-4014-8e84-43787c524bf8)
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/9b9472fe-ae0a-40e2-88cf-faa6eb1fdb4c)
+
+A tela a baixo será exibida:
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/3b2763ce-8dfd-4a05-b8c7-049eb90a4bab)
+
+Essa tela é exibida porque não houve uma configuração anterior e repare que o link está apontando para o Application Load Balancer.
+
+# Configurando o acesso ao Wordpress
+
+Selecione a linguagem "Português do Brasil e clique em continuar".
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/335516fb-ddac-4b19-943e-db8ed45907e2)
+
+Insira um título para o site, nome de usuário, senha, um e-mail válido e clique em "Instalar WordPress".
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/5423b20a-a972-4778-87bc-8d9bf696da51)
+
+Neste projeto, como as credenciais do banco de dados foram inseridas diretamente no Dockefile, elas não foram solicitadas.
+
+Na próxima tela, clique em Acessar.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/77043a30-ac37-46e0-9ef5-15bdc118368e)
+
+Insira o usuário e senhas criados e clique no botão "Acessar".
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/ce11469c-127b-4b9c-a0dd-2483da6b6d18)
+
+A próxima tela exibida, será a página inicial do Wordpress.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/eca4ef2a-a6d1-45f4-8ec7-2f19b22d750c)
 
 
 
