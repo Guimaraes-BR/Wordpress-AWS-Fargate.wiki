@@ -50,6 +50,14 @@ A criação do RDS, demora de 15 a 30 minutos.
 
 ![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/e4ed0765-1d50-425f-8c90-082d035d0935)
 
+Assim que o status mudar, precisaremos copiar o endpoint para ser utilizado no arquivo Dockerfile.
+
+Clique em "View connection details" e guarde as informações exibidas.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/a28db39a-8c63-485b-9b92-a77025986ab9)
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/986afb81-fd1b-4cf5-8eb0-8f2a87b7d366)
+
 
 ## _**Lembre-se de parar o banco de dados sempre que não for utilizado.**_
 
