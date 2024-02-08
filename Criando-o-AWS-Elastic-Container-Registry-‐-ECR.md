@@ -8,7 +8,7 @@ Com o portal AWS aberto, pesquise por ECR e clique no resultado "AWS Elastic Con
 
 ![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/d145889c-274b-4a73-bbf5-e10f7d27c9be)
 
-Na próxima tela, clique em "Create repository"
+Na próxima tela, clique em "Create repository".
 
 ![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/82b32e05-899f-4ca0-8bba-0f65049d4c15)
 
