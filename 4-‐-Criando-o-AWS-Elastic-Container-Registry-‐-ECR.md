@@ -20,11 +20,11 @@ Ao final da página, clique em "Create repository".
 
 ![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/cc3fc337-f797-49ff-91d9-4467f413189d)
 
-Confira que o repositório foi crido com sucesso.
+Confira que o repositório foi criado com sucesso.
 
 ![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/a6c63bac-cc02-4ab8-8eea-32e4e9889228)
 
-Agora será necessário executar alguns comandos no PowerShell, para que a imagem do arquivo Dockerfile seja inserida no AWS ECR e posteriormente utilizada para a criação do contâiner.
+Agora será necessário executar alguns comandos no PowerShell, para que a imagem do arquivo Dockerfile seja inserida no AWS ECR e posteriormente utilizada para a criação do contêiner.
 
 Selecione o _checkbox_ do repositório e clique em "View push commands" e será exibido uma tela com os comandos necessários
 
