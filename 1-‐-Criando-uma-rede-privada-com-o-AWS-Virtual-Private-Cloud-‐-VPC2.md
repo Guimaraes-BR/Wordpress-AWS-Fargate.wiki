@@ -2,7 +2,7 @@ Para o desenvolvimento do projeto, será necessário a criação de uma rede uti
 
 Esse serviço servirá para a conectividade entre os recursos.
 
-[AWS VPC](https://aws.amazon.com/pt/vpc/)
+[Mais detalhes sobre AWS VPC](https://aws.amazon.com/pt/vpc/)
 
 Após entrar no portal da AWS, pesquise por VPC e clique no resultado exibido.
 
