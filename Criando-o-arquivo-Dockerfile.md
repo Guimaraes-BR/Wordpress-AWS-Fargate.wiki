@@ -2,7 +2,7 @@ Após o Docker instalado e a conta na AWS criada, o primeiro passo será criar u
 
 Lembrando que a imagem criada para este laboratório, não abarca todo o conceito de segurança e melhores práticas e sim os serviços utilizados.
 
-Crie uma pasta e crie dentro dela o arquivo Dockerfile com o texto a baixo.
+Crie uma pasta e dentro dela o arquivo Dockerfile com o texto a baixo.
 
 ################################
 
