@@ -110,7 +110,7 @@ Será exibida a mensagem:
 
 ![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/87847577-a6c9-4b96-b43c-732b65820a87)
 
-O próximo passo, será criar o contêiner utilizando o AWS Elastic Container Service - ECS.
+O próximo passo, será configuraa os Security Groups.
 
 
 
