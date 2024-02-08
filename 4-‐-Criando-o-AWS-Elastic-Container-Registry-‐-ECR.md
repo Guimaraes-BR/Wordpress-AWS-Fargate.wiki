@@ -54,13 +54,13 @@ Após a finalização do passo 4, clique no nome do repositório e a imagem ser�
 
 ![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/9f42b82d-90a7-46fc-980e-f10616803f89)
 
-Para finalizar, será necessário copiar a URI da imagem, para ser utilizada na criação do contâiner.
+Para finalizar, será necessário copiar a URI da imagem, para ser utilizada na criação do contêiner.
 
 Clique em "latest" e na próxima tela, copie a URI e deixe salva em algum bloco de notas.
 
 ![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/67a01013-8b5c-4eca-ad1e-eb8b7955cc63)
 
-Executado todas essas ações, iremos criar o AWS Virtual Private Cloud - VPC.
+O próximo passo, será criar o Application Load Balancer.
 
 
 
