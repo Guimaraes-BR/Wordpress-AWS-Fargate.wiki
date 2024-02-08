@@ -1,4 +1,4 @@
-Após o Docker instalado e a conta na AWS criada, o primeiro passo será criar uma imagem Docker do Wordpress, utilizando o "VsCode" ou outro editor de sua preferência.
+Após o Docker instalado e a conta na AWS criada, o próximo passo será criar uma imagem Docker do Wordpress, utilizando o "VsCode" ou outro editor de sua preferência.
 
 Lembrando que a imagem criada para este laboratório, não abarca todo o conceito de segurança e melhores práticas e sim os serviços utilizados.
 
