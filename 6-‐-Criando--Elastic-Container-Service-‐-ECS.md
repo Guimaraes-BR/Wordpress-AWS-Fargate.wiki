@@ -154,7 +154,7 @@ A próxima tela exibida, será a página inicial do Wordpress.
 
 ![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/eca4ef2a-a6d1-45f4-8ec7-2f19b22d750c)
 
-
+O próximo passo, será associar um domínio DNS.
 
 
 
