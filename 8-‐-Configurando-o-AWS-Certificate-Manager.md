@@ -85,3 +85,10 @@ Em Listener configuration, altere para Redirect to URL e selecione a Porta HTTPS
 Para finalizar clique em "Save changes".
 
 Após essa alteração, o acesso com o Certificado seguro foi finalizado.
+
+Após essas configurações, toda requisição para o Wordpress, será direcionado para HTTPS.
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/c1f016cf-7c8f-400b-bac8-77d79fb29b25)
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/0764fa63-ef8c-4589-a529-60812bd08cfe)
+
