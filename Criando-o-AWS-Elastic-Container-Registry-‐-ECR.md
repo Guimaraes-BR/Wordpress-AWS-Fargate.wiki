@@ -60,7 +60,7 @@ Clique em "latest" e na próxima tela, copie a URI e deixe salva em algum bloco 
 
 ![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/67a01013-8b5c-4eca-ad1e-eb8b7955cc63)
 
-Executado todas essas ações, iremos para o serviço de banco de dados, AWS RDS.
+Executado todas essas ações, iremos criar o AWS Virtual Private Cloud - VPC.
 
 
 
