@@ -7,6 +7,7 @@ As configurações que envolvem o Wordpress, não serão aprofundadas.
 ## **Serviços utilizados:**
 
 * Docker;
+* AWS VPC;
 * AWS RDS;
 * AWS ECR;
 * AWS ECS/Fargate;
@@ -36,6 +37,10 @@ Criar usuário para acesso via CLI (veja até o final da página).
 [Criar usuário](https://docs.aws.amazon.com/pt_br/cli/latest/userguide/cli-authentication-user.html)
 
 _**### A execução deste projeto irá gerar custos nas execuções dos serviços, sendo assim, destrua o ambiente caso não seja mais utilizado.**_
+
+# Diagrama
+
+![image](https://github.com/Guimaraes-BR/Wordpress-AWS-Fargate/assets/54118947/106b9f0e-a5bd-451c-beb8-c42a5e40190f)
 
 
 
